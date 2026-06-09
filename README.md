@@ -141,7 +141,7 @@ src/main/java/com/firstclub/membership/
 
 ```bash
 # Clone the repo
-git clone https://github.com/YOUR_USERNAME/firstclub-membership-system.git
+git clone https://github.com/poojaverma02/firstclub-membership-system.git
 cd firstclub-membership-system
 
 # Run the app
